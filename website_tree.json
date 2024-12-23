@@ -1,0 +1,327 @@
+{
+  "request_id": "9c3d59fa-74bc-436a-b35e-d74440978ddc",
+  "status": "completed",
+  "website_url": "https://www.for9a.com/en",
+  "user_prompt": "extract the website full tree with links\n",
+  "result": {
+    "website_tree": {
+      "sections": [
+        {
+          "title": "Opportunities",
+          "link": "https://www.for9a.com/en/opportunity",
+          "subsections": [
+            {
+              "title": "Bachelor",
+              "link": "https://www.for9a.com/en/opportunity/category/Scholarships/bachelor"
+            },
+            {
+              "title": "Master",
+              "link": "https://www.for9a.com/en/opportunity/category/Scholarships/master"
+            },
+            {
+              "title": "PhD",
+              "link": "https://www.for9a.com/en/opportunity/category/Scholarships/phd"
+            },
+            {
+              "title": "Fully Funded Scholarships",
+              "link": "https://www.for9a.com/en/opportunity/category/Scholarships/all/Fully-Funded"
+            },
+            {
+              "title": "Partially funded Scholarships",
+              "link": "https://www.for9a.com/en/opportunity/category/Scholarships/all/Partial-funding"
+            },
+            {
+              "title": "Grants",
+              "link": "https://www.for9a.com/en/opportunity/category/Grants"
+            },
+            {
+              "title": "Scholarships",
+              "link": "https://www.for9a.com/en/opportunity/category/Scholarships"
+            },
+            {
+              "title": "Competitions and Awards",
+              "link": "https://www.for9a.com/en/opportunity/category/Competitions-and-Awards"
+            },
+            {
+              "title": "Trainings or Workshops",
+              "link": "https://www.for9a.com/en/opportunity/category/Trainings-or-Workshops"
+            },
+            {
+              "title": "Events, Festivals and Conferences",
+              "link": "https://www.for9a.com/en/opportunity/category/Events-Festivals-and-Conferences"
+            },
+            {
+              "title": "Volunteer Work",
+              "link": "https://www.for9a.com/en/opportunity/category/Volunteer-Work"
+            },
+            {
+              "title": "Fellowships",
+              "link": "https://www.for9a.com/en/opportunity/category/Fellowships"
+            },
+            {
+              "title": "Vocational and Technical Trainings",
+              "link": "https://www.for9a.com/en/opportunity/category/Vocational-and-Technical-Trainings"
+            },
+            {
+              "title": "Residencies and Exchange Programs",
+              "link": "https://www.for9a.com/en/opportunity/category/Residencies-and-Exchange-Programs"
+            }
+          ]
+        },
+        {
+          "title": "Jobs",
+          "link": "https://www.for9a.com/en/jobs",
+          "subsections": [
+            {
+              "title": "Accounting, Finance, and Investment",
+              "link": "https://www.for9a.com/en/jobs/fields/Accounting-Finance-and-Investment"
+            },
+            {
+              "title": "Administration Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Administration-Jobs"
+            },
+            {
+              "title": "Customer Service, Call Center Jobs, and Secretary",
+              "link": "https://www.for9a.com/en/jobs/fields/Customer-Service-Call-Center-Jobs-and-Secretary"
+            },
+            {
+              "title": "Media, Editing, and Translation Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Media-Editing-and-Translation-Jobs"
+            },
+            {
+              "title": "Design, Creative, and Arts Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Design-Creative-and-Arts-Jobs"
+            },
+            {
+              "title": "Engineering and Architecture Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Engineering-and-Architecture-Jobs"
+            },
+            {
+              "title": "Human Resources and Recruitment Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Human-Resources-and-Recruitment-Jobs"
+            },
+            {
+              "title": "Information Technology Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Information-Technology-Jobs"
+            },
+            {
+              "title": "Legal Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Legal-Jobs"
+            },
+            {
+              "title": "Transportation and Aviation Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Transportation-and-Aviation-Jobs"
+            },
+            {
+              "title": "Marketing and PR Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Marketing-and-PR-Jobs"
+            },
+            {
+              "title": "Healthcare Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Healthcare-Jobs"
+            },
+            {
+              "title": "Sales, procurement, and logistics",
+              "link": "https://www.for9a.com/en/jobs/fields/Sales-procurement-and-logistics"
+            },
+            {
+              "title": "Quality Control Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Quality-Control-Jobs"
+            },
+            {
+              "title": "Research and Development Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Research-and-Development-Jobs"
+            },
+            {
+              "title": "Teaching and Academics Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Teaching-and-Academics-Jobs"
+            },
+            {
+              "title": "Training and Development Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Training-and-Development-Jobs"
+            },
+            {
+              "title": "Community and Social Services Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Community-and-Social-Services-Jobs"
+            },
+            {
+              "title": "Government Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Government-Jobs"
+            },
+            {
+              "title": "Oil, Gas, and Energy Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Oil-Gas-and-Energy-Jobs"
+            },
+            {
+              "title": "Construction and Building",
+              "link": "https://www.for9a.com/en/jobs/fields/Construction-and-Building"
+            },
+            {
+              "title": "Manufacturing and Production Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Manufacturing-and-Production-Jobs"
+            },
+            {
+              "title": "Hospitality and Tourism Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Hospitality-and-Tourism-Jobs"
+            },
+            {
+              "title": "Vocational and Technical Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Vocational-and-Technical-Jobs"
+            },
+            {
+              "title": "Beauty and Fashion Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Beauty-and-Fashion-Jobs"
+            },
+            {
+              "title": "Cleaning Services Jobs",
+              "link": "https://www.for9a.com/en/jobs/fields/Cleaning-Services-Jobs"
+            },
+            {
+              "title": "Other",
+              "link": "https://www.for9a.com/en/jobs/fields/Other"
+            }
+          ]
+        },
+        {
+          "title": "Online Courses",
+          "link": "https://www.for9a.com/en/courses",
+          "subsections": [
+            {
+              "title": "Personal Development",
+              "link": "https://www.for9a.com/en/courses/category/Personal-Development"
+            },
+            {
+              "title": "Employability",
+              "link": "https://www.for9a.com/en/courses/category/employability"
+            },
+            {
+              "title": "Languages and Literature",
+              "link": "https://www.for9a.com/en/courses/category/Languages-and-Literature"
+            },
+            {
+              "title": "Arts, Design, and Music",
+              "link": "https://www.for9a.com/en/courses/category/Arts-Design-and-Music"
+            },
+            {
+              "title": "Filmmaking and Photography",
+              "link": "https://www.for9a.com/en/courses/category/Filmmaking-and-Photography"
+            },
+            {
+              "title": "Technology and Programming",
+              "link": "https://www.for9a.com/en/courses/category/technology-and-programming"
+            },
+            {
+              "title": "Psychology",
+              "link": "https://www.for9a.com/en/courses/category/Psychology"
+            },
+            {
+              "title": "Law, Human Rights, and Gender",
+              "link": "https://www.for9a.com/en/courses/category/Law-Human-Rights-and-Gender"
+            },
+            {
+              "title": "Education and Teaching",
+              "link": "https://www.for9a.com/en/courses/category/Education-and-Teaching"
+            },
+            {
+              "title": "Nutrition, Sport, and Health",
+              "link": "https://www.for9a.com/en/courses/category/Nutrition-Sport-and-Health"
+            },
+            {
+              "title": "Media and Journalism",
+              "link": "https://www.for9a.com/en/courses/category/Media-and-Journalism"
+            },
+            {
+              "title": "Marketing, Finance, and Business",
+              "link": "https://www.for9a.com/en/courses/category/Marketing-Finance-and-Business"
+            },
+            {
+              "title": "Medical and Biological Sciences",
+              "link": "https://www.for9a.com/en/courses/category/Medical-and-Biological-Sciences"
+            },
+            {
+              "title": "Fashion and Style",
+              "link": "https://www.for9a.com/en/courses/category/Fashion-and-Style"
+            },
+            {
+              "title": "Entrepreneurship and Innovation",
+              "link": "https://www.for9a.com/en/courses/category/Entrepreneurship-and-Innovation"
+            },
+            {
+              "title": "Hospitality and Tourism",
+              "link": "https://www.for9a.com/en/courses/category/Hospitality-and-Tourism"
+            },
+            {
+              "title": "Sciences",
+              "link": "https://www.for9a.com/en/courses/category/Sciences"
+            },
+            {
+              "title": "Politics and Economy",
+              "link": "https://www.for9a.com/en/courses/category/Politics-and-Economy"
+            },
+            {
+              "title": "Social Sciences",
+              "link": "https://www.for9a.com/en/courses/category/Social-Sciences"
+            },
+            {
+              "title": "Philosophy and Religion",
+              "link": "https://www.for9a.com/en/courses/category/Philosophy-and-Religion"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "title": "About Forsa",
+          "link": "https://www.for9a.com/en/about"
+        },
+        {
+          "title": "Contact us",
+          "link": "https://www.for9a.com/en/contact"
+        },
+        {
+          "title": "For Business",
+          "link": "https://www.for9a.com/en/for-business"
+        },
+        {
+          "title": "Privacy Policy",
+          "link": "https://www.for9a.com/en/privacy-policy"
+        },
+        {
+          "title": "FAQ",
+          "link": "https://www.for9a.com/en/faq"
+        },
+        {
+          "title": "Sitemap",
+          "link": "https://www.for9a.com/en/sitemap"
+        }
+      ],
+      "social_media": [
+        {
+          "platform": "YouTube",
+          "link": "https://www.youtube.com/@for9acom"
+        },
+        {
+          "platform": "Telegram",
+          "link": "https://t.me/forsadotco"
+        },
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/for9acom/"
+        },
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/for9a"
+        },
+        {
+          "platform": "X",
+          "link": "https://x.com/FOR9Acom"
+        },
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/company/for9a"
+        }
+      ]
+    }
+  },
+  "error": ""
+}
