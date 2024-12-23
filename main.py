@@ -64,17 +64,92 @@ class ScholarshipScraper:
         Leave fields empty ("") if information is not found. Format should match the structure exactly."""
 
     def extract_scholarship_data(self, html_content: str) -> Dict[str, Any]:
-        """Use Gemini to extract structured data from HTML"""
+        """
+        Use Gemini to extract structured data from HTML with improved error handling
+        and retries.
+        
+        Args:
+            html_content (str): Raw HTML content to process
+            
+        Returns:
+            Dict[str, Any]: Extracted scholarship data or None if extraction fails
+        """
+        # Clean the HTML content
         cleaned_content = self.clean_html(html_content)
+        if not cleaned_content:
+            print("Warning: No content after cleaning HTML")
+            return None
+            
+        # Generate the prompt
         prompt = self.generate_prompt(cleaned_content)
         
-        try:
-            response = self.model.generate_content(prompt)
-            parsed_data = json.loads(response.text)
-            return parsed_data
-        except Exception as e:
-            print(f"Error extracting data: {e}")
-            return None
+        # Configure retry parameters
+        max_retries = 3
+        current_try = 0
+        base_delay = 2  # Base delay in seconds
+        
+        while current_try < max_retries:
+            try:
+                # Generate content with Gemini
+                generation_config = {
+                    "temperature": 0.3,  # Lower temperature for more consistent output
+                    "top_p": 0.8,
+                    "top_k": 40
+                }
+                
+                response = self.model.generate_content(
+                    prompt,
+                    generation_config=generation_config
+                )
+                
+                # Handle different response formats
+                if hasattr(response, 'text'):
+                    content = response.text
+                else:
+                    # For newer Gemini versions that return parts
+                    content = ''
+                    for part in response.parts:
+                        if hasattr(part, 'text'):
+                            content += part.text
+                        
+                # Clean the content
+                content = content.strip()
+                if not content:
+                    raise ValueError("Empty response from Gemini")
+                
+                # Remove any markdown code block indicators if present
+                content = content.replace('```json', '').replace('```', '')
+                
+                # Attempt to parse JSON
+                try:
+                    parsed_data = json.loads(content)
+                    
+                    # Validate the parsed data has required fields
+                    if not isinstance(parsed_data, dict):
+                        raise ValueError("Parsed data is not a dictionary")
+                        
+                    # Success! Return the parsed data
+                    return parsed_data
+                    
+                except json.JSONDecodeError as e:
+                    print(f"JSON Parse Error: {str(e)}")
+                    print(f"Raw content (first 500 chars): {content[:500]}...")
+                    raise
+                    
+            except Exception as e:
+                current_try += 1
+                print(f"Error on attempt {current_try}: {str(e)}")
+                
+                if current_try < max_retries:
+                    # Calculate exponential backoff delay
+                    delay = base_delay * (2 ** (current_try - 1))
+                    print(f"Retrying in {delay} seconds... (Attempt {current_try + 1} of {max_retries})")
+                    time.sleep(delay)
+                else:
+                    print("Max retries reached. Moving to next item.")
+                    return None
+        
+        return None
 
     def save_scholarship(self, data: Dict[str, Any], filename: str):
         """Save extracted scholarship data to JSON file"""
