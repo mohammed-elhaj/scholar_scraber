@@ -120,6 +120,8 @@ def process_scholarship_files(input_folder):
 
 # Example usage
 if __name__ == "__main__":
-    # Replace with your input folder path
-    input_folder = "D:\\Projects\\Startup\\scholar_scraber\\scholarships\\Bachelor-Master-Phd-Scholarships"
+    import sys
+
+    # Usage: python importer_multi.py [folder of scholarship JSON files]
+    input_folder = sys.argv[1] if len(sys.argv) > 1 else "scholarships/Bachelor-Master-Phd-Scholarships"
     process_scholarship_files(input_folder)

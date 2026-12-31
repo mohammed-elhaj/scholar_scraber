@@ -3,6 +3,8 @@ from bs4 import BeautifulSoup
 import json
 import time
 from typing import Dict, List, Optional
+import os
+
 import google.generativeai as genai
 
 class For9aAnalyzer:
@@ -14,7 +16,8 @@ class For9aAnalyzer:
         }
         # Initialize Gemini
         genai.configure(api_key=api_key)
-        self.model = genai.GenerativeModel('gemini-pro')
+        # gemini-pro has been retired; pick any current model with GEMINI_MODEL
+        self.model = genai.GenerativeModel(os.getenv('GEMINI_MODEL', 'gemini-3.5-flash-lite'))
 
     def fetch_page(self, url: str) -> Optional[str]:
         """Fetch page content with error handling and rate limiting"""

@@ -12,7 +12,8 @@ class ScholarshipScraper:
     def __init__(self, api_key: str):
         # Initialize Gemini
         genai.configure(api_key=api_key)
-        self.model = genai.GenerativeModel('gemini-pro')
+        # gemini-pro has been retired; pick any current model with GEMINI_MODEL
+        self.model = genai.GenerativeModel(os.getenv('GEMINI_MODEL', 'gemini-3.5-flash-lite'))
         
         # Load JSON structure
         with open('structure.json', 'r') as f:

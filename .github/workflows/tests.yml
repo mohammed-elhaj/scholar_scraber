@@ -1,0 +1,17 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # No Gemini key or SDK needed: the tests cover parsing and post-processing
+      - run: pip install pytest beautifulsoup4 requests
+      - run: pytest -q tests
