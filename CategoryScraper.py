@@ -1,9 +1,9 @@
 import os
 from typing import List, Dict
-from scholarship_scraper import ScholarshipScraper, ScholarshipURLScraper
+from main import ScholarshipScraper, ScholarshipURLScraper
 
 class CategoryScraper:
-    def __init__(self, api_key: str, base_output_dir: str = "/content/scholar_scraper"):
+    def __init__(self, api_key: str, base_output_dir: str = "scholarships"):
         """
         Initialize the category scraper
         

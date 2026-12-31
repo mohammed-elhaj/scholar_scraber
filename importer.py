@@ -227,8 +227,11 @@ class ScholarshipImporter:
 
 
 if __name__ == "__main__":
+    import sys
+
+    # Usage: python importer.py <folder of JSON files> <TYPE>
+    # TYPE is a ScholarshipType name, e.g. BACHELOR, MASTER, PHD, CONFERENCE
+    if len(sys.argv) != 3:
+        sys.exit("Usage: python importer.py <folder> <TYPE>")
     importer = ScholarshipImporter()
-    
-    # Process conference scholarships
-    folder_path = "D:\\Projects\\Startup\\scholar_scraber\\scholarships\\processed_scholarships\\undergraduate"
-    importer.process_folder(folder_path, "BACHELOR")
+    importer.process_folder(sys.argv[1], sys.argv[2])
